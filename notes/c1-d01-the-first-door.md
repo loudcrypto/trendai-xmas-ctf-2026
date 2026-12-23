@@ -24,7 +24,7 @@ Screenshots: c1-d01-query.png (full page), c1-d01-answer.png (single row)
 
 ### Dead ends
 
-In the first iteration, I used Explorer with Endpoint as the data source and Log Type set to ALL, with a custom period from 2026-11-04 13:43:00 to 14:00. I used only an asterisk (`*`) in the search bar, which matches everything. No luck. Too much data. Too much noise.
+In the first iteration, I used Explorer with Endpoint as the data source and Log Type set to ALL, with a custom period from 2026-11-04 13:41:00 to 14:00. I used only an asterisk (`*`) in the search bar, which matches everything. No luck. Too much data. Too much noise.
 
 ### Lesson learned
 
