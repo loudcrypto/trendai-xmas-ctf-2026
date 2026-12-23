@@ -1,1 +1,1 @@
-# trendai-xmas-ctf-2026.
+# trendai-xmas-ctf-2026
