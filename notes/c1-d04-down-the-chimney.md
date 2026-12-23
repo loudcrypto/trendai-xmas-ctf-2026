@@ -1,7 +1,7 @@
 ## Door 4: Down the Chimney | Chapter 1: The Alert | 20 points
 
 - **Question:** Whose VPN session uploaded the lure file to the Finance share? (account name)
-- **Status:** solved
+- **Status:** Solved
 - **Time:** 22:15-22:25 (10 min)
 - **Flag:** j.nissen
 
