@@ -1,7 +1,7 @@
 ## Door 1: The First Door | Chapter 1: The Alert | 10 points
 
 - **Question:** Which workstation raised the alert about a hidden, encoded PowerShell command? (host name)
-- **Status:** solved
+- **Status:** Solved
 - **Time:** 18:50-19:34, 19:48-20:00 (56 min)
 - **Flag:** DESKTOP-S0LRJ3V
 
@@ -30,4 +30,4 @@ In the first iteration, I used Explorer with Endpoint as the data source and Log
 
 ### Lesson learned
 
-ques, with Event Severity set to Critical, High and Medium, and Detected set to Last 30 Days. Then I just scrolled down to around 13:43:00 and found a PowerShell-related entry with the hostname.
+I feel like this iteration of the CTF and the platform are stricter about how you can query data.
