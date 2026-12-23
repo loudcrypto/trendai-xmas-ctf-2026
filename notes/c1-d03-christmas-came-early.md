@@ -1,7 +1,7 @@
 ## Door 3: Christmas Came Early | Chapter 1: The Alert | 20 points
 
 - **Question:** Which file in the user's Downloads folder told them to run it? (file name)
-- **Status:** solved
+- **Status:** Solved
 - **Time:** 22:00-22:05 (5 min)
 - **Flag:** julebonus_2026.html
 
