@@ -7,7 +7,7 @@
 
 ### What worked
 
-The next pivot was to use Observed Attack Techniques, with Event Severity set to Critical, High and Medium, and Detected set to Last 30 Days. Then I just scrolled down to around 13:43:00 and found a PowerShell-related entry with the hostname.
+The next pivot was to use Observed Attack Techniques, with Event Severity set to Critical, High and Medium, and Detected set to Last 30 Days. Then I just scrolled down to around 13:41:00 and found a PowerShell-related entry with the hostname.
 
 ### Key evidence
 
