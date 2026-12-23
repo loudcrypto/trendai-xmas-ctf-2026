@@ -1,4 +1,4 @@
-## Door 1: The First Door | Chapter 1: The Alert | [points]
+## Door 1: The First Door | Chapter 1: The Alert | 10 points
 
 - **Question:** Which workstation raised the alert about a hidden, encoded PowerShell command? (host name)
 - **Status:** solved
