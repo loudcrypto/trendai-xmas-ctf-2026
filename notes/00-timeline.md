@@ -8,13 +8,14 @@
 | Time | Host | User | What happened | Source | Sure? |
 |------|------|------|---------------|--------|-------|
 | ? | ns01-tmlab | ? | NetScaler gateway exploited via CVE-2026-88771 | Door 6, Threat Intelligence | No |
+| 13:00:36 | ns01-tmlab | - (session 0) | POST request to /logon/LogonPoint/custom/receiver.min.css from 92.118.204.229, with a Base64 string in the User-Agent | Bonus 1, Third-Party Logs | Yes |
+| 13:05:51 | ns01-tmlab | j.nissen | GET request to /vpn/index.html from 92.118.204.229 (session 10041) | Bonus 1, Third-Party Logs | Yes |
 | ? | ns01-tmlab | j.nissen | VPN session from 92.118.204.229 uploaded the lure file to the Finance share | Doors 4 and 5, Third-Party Logs | No |
 | ? | DESKTOP-S0LRJ3V | TMLAB\Administrator | Opened julebonus_2026.html from Downloads in Edge | Door 3, Explorer | Yes |
 | 13:41:07 | DESKTOP-S0LRJ3V | ? | Hidden PowerShell command, pasted into the Run dialog (2 detections) | Doors 1 and 2, Observed Attack Techniques, Explorer | Yes |
 | 13:41:08 | DESKTOP-S0LRJ3V | ? | Encoded PowerShell command detected | Door 1, Observed Attack Techniques | Yes |
+| 13:41:14 | DESKTOP-S0LRJ3V | Administrator | bitsadmin started the job ElfcrewSync to download elfcrew_stage2.dat from temper | Door 7, Explorer | Yes |
 | 13:49:47 | ns01-tmlab | j.nissen | GET request to 192.168.50.88 through the VPN, from 92.118.204.229 (session 10041) | Door 4, Third-Party Logs | Yes |
-| 13:00:36 | ns01-tmlab | - (session 0) | POST request to /logon/LogonPoint/custom/receiver.min.css from 92.118.204.229, with a Base64 string in the User-Agent | Bonus 1, Third-Party Logs | Yes |
-| 13:05:51 | ns01-tmlab | j.nissen | GET request to /vpn/index.html from 92.118.204.229 (session 10041) | Bonus 1, Third-Party Logs | Yes |
 
 ## Things to search for again
 | Type | Value | First seen in | Searched everywhere? |
@@ -31,6 +32,9 @@
 | CVE | CVE-2026-88771 | Door 6 | No |
 | File | receiver.min.css | Bonus 1 | No |
 | Text | INDEX: (in the User-Agent) | Bonus 1 | No |
+| Host | temper | Door 7 | No |
+| File | elfcrew_stage2.dat | Door 7 | No |
+| Text | ElfcrewSync | Door 7 | No |
 
 ## Answered
 - **What did the hidden command do?** Printed "ELFCREW-STAGE2", then waited half a second (Door 2)
