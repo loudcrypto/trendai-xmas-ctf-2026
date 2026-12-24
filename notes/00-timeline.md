@@ -16,6 +16,7 @@
 | 13:41:08 | DESKTOP-S0LRJ3V | ? | Encoded PowerShell command detected | Door 1, Observed Attack Techniques | Yes |
 | 13:41:14 | DESKTOP-S0LRJ3V | Administrator | bitsadmin started the job ElfcrewSync to download elfcrew_stage2.dat from temper | Door 7, Explorer | Yes |
 | 13:41 | DESKTOP-S0LRJ3V | ? | elfcrew_stage2.dat saved, listing the access as LOT-1224, already sold | Door 8, Response Management | Yes |
+| ? | DESKTOP-S0LRJ3V | ? | Scheduled task NorthPoleSync set to run the second stage at every logon | Door 9, question only | No |
 | 13:49:47 | ns01-tmlab | j.nissen | GET request to 192.168.50.88 through the VPN, from 92.118.204.229 (session 10041) | Door 4, Third-Party Logs | Yes |
 
 ## Things to search for again
@@ -38,6 +39,9 @@
 | Text | ElfcrewSync | Door 7 | No |
 | Text | LOT-1224 | Door 8 | No |
 | SHA-256 | 05cbe1fb255cc2b25f42cbcd3a02f9d35ba60bbc5af0f3ebdc00ee18f0d973bd | Door 8 | No |
+| Text | NorthPoleSync | Door 9 | No |
+| Host | TM-AD01 | Door 9 | No |
+| IP | 192.168.10.110 (TM-AD01) | Door 9 | No |
 
 ## Answered
 - **What did the hidden command do?** Printed "ELFCREW-STAGE2", then waited half a second (Door 2)
