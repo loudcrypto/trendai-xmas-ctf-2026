@@ -21,7 +21,9 @@
 | 13:41 | DESKTOP-S0LRJ3V | ? | elfcrew_stage2.dat saved, listing the access as LOT-1224, already sold | Door 8, Response Management | Yes |
 | ? | DESKTOP-S0LRJ3V | ? | Scheduled task NorthPoleSync set to run the second stage at every logon | Door 9, question only | No |
 | 13:41:20 | DESKTOP-S0LRJ3V | Administrator | msiexec started a silent install of SleighUpdate.msi from temper | Door 10, Explorer | Yes |
-| 13:41:21 | DESKTOP-S0LRJ3V | ? | ? | Door 10, Explorer | ? |
+| 13:41:21 | DESKTOP-S0LRJ3V | Administrator | msiexec connected to 192.168.50.88 on port 443 | Door 10, Explorer | Yes |
+| 13:41:27 | DESKTOP-S0LRJ3V | Administrator | reg.exe tried to save the SAM hive to C:\Windows\SystemTemp\sam-backup-69d9cd38-6939-4a.hiv | Door 12, Explorer | Yes |
+| 13:41:27 | DESKTOP-S0LRJ3V | ? | Server & Workload Protection detected the SAM command as malware behaviour (result: Terminated) | Door 12, Explorer | Yes |
 | 13:49:47 | ns01-tmlab | j.nissen | GET request to 192.168.50.88 through the VPN, from 92.118.204.229 (session 10041) | Door 4, Third-Party Logs | Yes |
 
 ## Things to search for again
@@ -51,6 +53,7 @@
 | IP | 23.27.143.20 (port 9000) | Door 11 | No |
 | File | /var/tmp/.m.py (main.py) | Door 11 | No |
 | File | .ctxs.receiver | Door 11 | No |
+| File | sam-backup-69d9cd38-6939-4a.hiv | Door 12 | No |
 
 ## Answered
 - **What did the hidden command do?** Printed "ELFCREW-STAGE2", then waited half a second (Door 2)
