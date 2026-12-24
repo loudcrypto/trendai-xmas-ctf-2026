@@ -1,7 +1,7 @@
 ## Door 16: Worth a Visit | Chapter 3: The Buyer Moves | 20 points
 
 - **Question:** Which host and TCP port did the attacker test from the finance PC? (HOST:PORT)
-- **Status:** solved
+- **Status:** Solved
 - **Time:** 20:29-20:32 (3 min)
 - **Flag:** DESKTOP-4GE5HC3:3389
 
