@@ -3,7 +3,7 @@
 ## Door 7: For Sale | Chapter 2: ? | 20 points
 
 - **Question:** What did the attacker name the background transfer that delivered the second stage? (job name)
-- **Status:** solved
+- **Status:** Solved
 - **Time:** 07:13-07:22 (9 min)
 - **Flag:** ElfcrewSync
 
