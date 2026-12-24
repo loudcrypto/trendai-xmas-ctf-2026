@@ -1,7 +1,7 @@
-## Door 15: Door to Door | Chapter 3: The Buyer Moves | ? points
+## Door 15: Door to Door | Chapter 3: The Buyer Moves | 20 points
 
 - **Question:** Which network did the buyer's ping loop walk through? (first three octets, e.g. 10.1.2)
-- **Status:** solved
+- **Status:** Solved
 - **Time:** 20:03-20:05 (2 min)
 - **Flag:** 192.168.50
 
