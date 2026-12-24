@@ -20,7 +20,7 @@ I found the answer in the Threat Intelligence Hub, in the report "NetScaler Expl
 - **Last sweep:** 2026-10-19 16:07:42
 - **Matching event in the NetScaler logs:** ?
 
-[Threat Intelligence report](../screenshots/c1-d06-answer.png)
+![Threat Intelligence report](../screenshots/c1-d06-answer.png)
 
 ### Dead ends
 
