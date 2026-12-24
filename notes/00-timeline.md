@@ -17,6 +17,8 @@
 | 13:41:14 | DESKTOP-S0LRJ3V | Administrator | bitsadmin started the job ElfcrewSync to download elfcrew_stage2.dat from temper | Door 7, Explorer | Yes |
 | 13:41 | DESKTOP-S0LRJ3V | ? | elfcrew_stage2.dat saved, listing the access as LOT-1224, already sold | Door 8, Response Management | Yes |
 | ? | DESKTOP-S0LRJ3V | ? | Scheduled task NorthPoleSync set to run the second stage at every logon | Door 9, question only | No |
+| 13:41:20 | DESKTOP-S0LRJ3V | Administrator | msiexec started a silent install of SleighUpdate.msi from temper | Door 10, Explorer | Yes |
+| 13:41:21 | DESKTOP-S0LRJ3V | ? | ? | Door 10, Explorer | ? |
 | 13:49:47 | ns01-tmlab | j.nissen | GET request to 192.168.50.88 through the VPN, from 92.118.204.229 (session 10041) | Door 4, Third-Party Logs | Yes |
 
 ## Things to search for again
@@ -42,6 +44,7 @@
 | Text | NorthPoleSync | Door 9 | No |
 | Host | TM-AD01 | Door 9 | No |
 | IP | 192.168.10.110 (TM-AD01) | Door 9 | No |
+| File | SleighUpdate.msi | Door 10 | No |
 
 ## Answered
 - **What did the hidden command do?** Printed "ELFCREW-STAGE2", then waited half a second (Door 2)
