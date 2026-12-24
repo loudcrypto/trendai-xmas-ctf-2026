@@ -9,7 +9,7 @@
 |------|------|------|---------------|--------|-------|
 | ? | ns01-tmlab | ? | NetScaler gateway exploited via CVE-2026-88771 | Door 6, Threat Intelligence | No |
 | 13:00:36 | ns01-tmlab | - (session 0) | POST request to /logon/LogonPoint/custom/receiver.min.css from 92.118.204.229, with a Base64 string in the User-Agent | Bonus 1, Third-Party Logs | Yes |
-| 13:00:43 | ns01-tmlab | nsroot (uid=0) | curl downloaded main.py from 23.27.143.20:9000, saved it as /var/tmp/.m.py and ran it with python3 | Door 11, Third-Party Logs | Yes |
+| 13:00:43 | ns01-tmlab | nsroot (uid=0) | curl downloaded main.py from 23.27.143.20:9000, saved it as /var/tmp/.m.py and ran it with python3 | Door 11 and Bonus 2, Third-Party Logs | Yes |
 | 13:00:45 | ns01-tmlab | uid=0 | Wrote /var/netscaler/logon/LogonPoint/custom/.ctxs.receiver, with receiver.min.css as an alias for it | Door 11, Third-Party Logs | Yes |
 | 13:00:48 | ns01-tmlab | ? | Added "php_engine on" to /etc/httpd.conf and reloaded the web server | Door 11, Third-Party Logs | Yes |
 | 13:05:51 | ns01-tmlab | j.nissen | GET request to /vpn/index.html from 92.118.204.229 (session 10041) | Bonus 1, Third-Party Logs | Yes |
