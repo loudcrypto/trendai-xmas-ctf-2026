@@ -1,8 +1,8 @@
 ## Door 13: Silent Night | Chapter 3: The Buyer Moves | 30 points
 
 - **Question:** Which of the attacker's alerts did the night shift close as a false positive? (the case's name, which is also the alert's)
-- **Status:** open
-- **Time:** 19:27-?
+- **Status:** Solved
+- **Time:** 19:27-19:30 (3 min)
 - **Flag:** [Threat Hunting] BITSAdmin Job Execution
 
 ### What worked
