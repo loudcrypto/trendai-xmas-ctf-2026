@@ -27,6 +27,7 @@
 | 13:44:35 | ? | ? | Alert "[Threat Hunting] BITSAdmin Job Execution" created, later closed as a false positive | Door 13, Workbench | Yes |
 | 13:47:01 | DESKTOP-S0LRJ3V | Administrator | net.exe looked up the domain account svc_rudolph | Door 14, Explorer | Yes |
 | 13:47:08 | DESKTOP-S0LRJ3V | Administrator | cmd.exe ran a ping loop over 192.168.50.1 to 192.168.50.20 | Door 15, Explorer | Yes |
+| 13:47:23 | DESKTOP-S0LRJ3V | Administrator | PowerShell tested whether DESKTOP-4GE5HC3 answers on port 3389 (RDP) | Door 16, Explorer | Yes |
 | 13:49:47 | ns01-tmlab | j.nissen | GET request to 192.168.50.88 through the VPN, from 92.118.204.229 (session 10041) | Door 4, Third-Party Logs | Yes |
 
 ## Things to search for again
@@ -59,6 +60,7 @@
 | File | sam-backup-69d9cd38-6939-4a.hiv | Door 12 | No |
 | User | svc_rudolph | Door 14 | No |
 | Network | 192.168.50 | Door 15 | No |
+| Host | DESKTOP-4GE5HC3 | Door 16 | No |
 
 ## Answered
 - **What did the hidden command do?** Printed "ELFCREW-STAGE2", then waited half a second (Door 2)
