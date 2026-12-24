@@ -1,7 +1,7 @@
 ## Door 12: The Keyring | Chapter 2: For Sale | 30 points
 
 - **Question:** On DESKTOP-S0LRJ3V, which file did the attacker try to save the SAM hive to? (file name)
-- **Status:** solved
+- **Status:** Solved
 - **Time:** 11:50-11:53 (3 min)
 - **Flag:** sam-backup-69d9cd38-6939-4a.hiv
 
