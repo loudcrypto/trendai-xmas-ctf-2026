@@ -1,7 +1,7 @@
 ## Bonus 2: A Present of Its Own | Chapter 2: For Sale | 20 points
 
 - **Question:** From which URL did the NetScaler appliance download that script, right after the exploit? (full URL)
-- **Status:** solved
+- **Status:** Solved
 - **Time:** 12:06-12:08 (2 min)
 - **Flag:** http://23.27.143.20:9000/main.py
 
