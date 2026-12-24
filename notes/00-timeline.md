@@ -25,6 +25,7 @@
 | 13:41:27 | DESKTOP-S0LRJ3V | Administrator | reg.exe tried to save the SAM hive to C:\Windows\SystemTemp\sam-backup-69d9cd38-6939-4a.hiv | Door 12, Explorer | Yes |
 | 13:41:27 | DESKTOP-S0LRJ3V | ? | Server & Workload Protection detected the SAM command as malware behaviour (result: Terminated) | Door 12, Explorer | Yes |
 | 13:44:35 | ? | ? | Alert "[Threat Hunting] BITSAdmin Job Execution" created, later closed as a false positive | Door 13, Workbench | Yes |
+| 13:47:01 | DESKTOP-S0LRJ3V | Administrator | net.exe looked up the domain account svc_rudolph | Door 14, Explorer | Yes |
 | 13:49:47 | ns01-tmlab | j.nissen | GET request to 192.168.50.88 through the VPN, from 92.118.204.229 (session 10041) | Door 4, Third-Party Logs | Yes |
 
 ## Things to search for again
@@ -55,6 +56,7 @@
 | File | /var/tmp/.m.py (main.py) | Door 11 | No |
 | File | .ctxs.receiver | Door 11 | No |
 | File | sam-backup-69d9cd38-6939-4a.hiv | Door 12 | No |
+| User | svc_rudolph | Door 14 | No |
 
 ## Answered
 - **What did the hidden command do?** Printed "ELFCREW-STAGE2", then waited half a second (Door 2)
