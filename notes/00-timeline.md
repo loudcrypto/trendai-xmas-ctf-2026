@@ -35,7 +35,7 @@
 | 13:49:10 | TM-AD01 | SYSTEM | naughty_or_nice.bat ran nltest to list the domain's trusts | Door 19 and Bonus 3, Explorer | Yes |
 | ? | TM-AD01 | SYSTEM | PowerShell script dropped the ransomware file santa_x64.exe, which was never run | Door 20, Observed Attack Techniques | No |
 | 13:49:22 | DESKTOP-S0LRJ3V | SYSTEM | temper-agent.exe created 7a1c9e44d8f3b2a6e0c5d9f1a3b7c2e8_krampus in the MachineKeys folder, never run | Door 22, Explorer | Yes |
-| 13:49:47 | ns01-tmlab | j.nissen | GET request to 192.168.50.88 through the VPN, from 92.118.204.229 (session 10041) | Door 4, Third-Party Logs | Yes |
+| 13:49:47 | ns01-tmlab | j.nissen | GET request to 192.168.50.88 through the VPN, from 92.118.204.229 (session 10041), 1874231296 bytes out | Doors 4 and 23, Third-Party Logs | Yes |
 | 13:54:37 | TM-AD01 | - (SOC) | SOC collected the ransom note README_RESTORE_FILES.txt (task RM-20261104-00032) | Door 21, Response Management | Yes |
 
 ## Things to search for again
