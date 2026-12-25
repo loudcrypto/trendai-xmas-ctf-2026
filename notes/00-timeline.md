@@ -33,6 +33,7 @@
 | 13:48:51 | DESKTOP-4GE5HC3 | SYSTEM | net.exe looked up the domain account adm.nikolaj | Bonus 3, Explorer | Yes |
 | 13:48:55 | DESKTOP-4GE5HC3 | SYSTEM | rclone.exe started, with a command to copy data to https://temper/api/lab-sink/upload | Door 18, Explorer | Yes |
 | 13:49:10 | TM-AD01 | SYSTEM | naughty_or_nice.bat ran nltest to list the domain's trusts | Door 19 and Bonus 3, Explorer | Yes |
+| ? | TM-AD01 | SYSTEM | PowerShell script dropped the ransomware file santa_x64.exe, which was never run | Door 20, Observed Attack Techniques | No |
 | 13:49:47 | ns01-tmlab | j.nissen | GET request to 192.168.50.88 through the VPN, from 92.118.204.229 (session 10041) | Door 4, Third-Party Logs | Yes |
 
 ## Things to search for again
@@ -72,6 +73,7 @@
 | IP | 192.168.10.33 (DESKTOP-4GE5HC3) | Door 18 | No |
 | User | adm.nikolaj | Bonus 3 | No |
 | File | naughty_or_nice.bat | Door 19 | No |
+| File | santa_x64.exe | Door 20 | No |
 
 ## Answered
 - **What did the hidden command do?** Printed "ELFCREW-STAGE2", then waited half a second (Door 2)
