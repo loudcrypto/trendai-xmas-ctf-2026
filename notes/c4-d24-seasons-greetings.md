@@ -1,7 +1,7 @@
 ## Door 24: Season's Greetings | Chapter 4: Christmas Eve | 50 points
 
 - **Question:** Recover the message hidden in the Christmas card's pixels. Which handle is it signed with?
-- **Status:** solved
+- **Status:** Solved
 - **Time:** 16:09-16:37 (28 min)
 - **Flag:** BLiPBL0P_NDRM4zt3R
 

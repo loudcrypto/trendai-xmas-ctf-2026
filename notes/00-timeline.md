@@ -37,6 +37,7 @@
 | 13:49:22 | DESKTOP-S0LRJ3V | SYSTEM | temper-agent.exe created 7a1c9e44d8f3b2a6e0c5d9f1a3b7c2e8_krampus in the MachineKeys folder, never run | Door 22, Explorer | Yes |
 | 13:49:47 | ns01-tmlab | j.nissen | GET request to 192.168.50.88 through the VPN, from 92.118.204.229 (session 10041), 1874231296 bytes out | Doors 4 and 23, Third-Party Logs | Yes |
 | 13:54:37 | TM-AD01 | - (SOC) | SOC collected the ransom note README_RESTORE_FILES.txt (task RM-20261104-00032) | Door 21, Response Management | Yes |
+| 13:54:41 | DESKTOP-S0LRJ3V | - (SOC) | SOC collected christmas_card_2026.png (task RM-20261104-00033), which has the handle BLiPBL0P_NDRM4zt3R hidden in its pixels | Door 24, Response Management | Yes |
 
 ## Things to search for again
 | Type | Value | First seen in | Searched everywhere? |
@@ -79,6 +80,8 @@
 | File | README_RESTORE_FILES.txt | Door 21 | No |
 | Text | TMLAB-2026-1224 | Door 21 | No |
 | File | 7a1c9e44d8f3b2a6e0c5d9f1a3b7c2e8_krampus | Door 22 | No |
+| File | christmas_card_2026.png | Door 24 | No |
+| Text | BLiPBL0P_NDRM4zt3R | Door 24 | No |
 
 ## Answered
 - **What did the hidden command do?** Printed "ELFCREW-STAGE2", then waited half a second (Door 2)
