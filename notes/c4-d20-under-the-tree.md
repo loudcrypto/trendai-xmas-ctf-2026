@@ -1,7 +1,7 @@
 ## Door 20: Under the Tree | Chapter 4: Christmas Eve | 20 points
 
 - **Question:** Which ransomware binary was dropped on TM-AD01? It was never run. (file name)
-- **Status:** solved
+- **Status:** Solved
 - **Time:** 13:25-13:44, 14:44-15:01 (36 min)
 - **Flag:** santa_x64.exe
 
