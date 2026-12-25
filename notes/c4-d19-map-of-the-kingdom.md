@@ -1,7 +1,7 @@
 ## Door 19: Map of the Kingdom | Chapter 4: Christmas Eve | 20 points
 
 - **Question:** Which script mapped the domain's controllers and trusts on TM-AD01? (file name)
-- **Status:** solved
+- **Status:** Solved
 - **Time:** 13:12-13:15 (3 min)
 - **Flag:** naughty_or_nice.bat
 
