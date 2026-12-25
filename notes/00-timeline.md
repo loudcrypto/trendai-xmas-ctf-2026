@@ -7,6 +7,7 @@
 ## Events (in order of attacker activity)
 | Time | Host | User | What happened | Source | Sure? |
 |------|------|------|---------------|--------|-------|
+| 12:50:02 | TM-AD01 | SYSTEM | naughty_or_nice.bat ran nltest to list the domain's trusts (earlier run, before the gateway events) | Door 19, Explorer | Yes |
 | ? | ns01-tmlab | ? | NetScaler gateway exploited via CVE-2026-88771 | Door 6, Threat Intelligence | No |
 | 13:00:36 | ns01-tmlab | - (session 0) | POST request to /logon/LogonPoint/custom/receiver.min.css from 92.118.204.229, with a Base64 string in the User-Agent | Bonus 1, Third-Party Logs | Yes |
 | 13:00:43 | ns01-tmlab | nsroot (uid=0) | curl downloaded main.py from 23.27.143.20:9000, saved it as /var/tmp/.m.py and ran it with python3 | Door 11 and Bonus 2, Third-Party Logs | Yes |
@@ -31,6 +32,7 @@
 | 13:48:43 | DESKTOP-4GE5HC3 | ? | sc.exe tried to create the service JingleUpdateSvc | Door 17, Explorer | Yes |
 | 13:48:51 | DESKTOP-4GE5HC3 | SYSTEM | net.exe looked up the domain account adm.nikolaj | Bonus 3, Explorer | Yes |
 | 13:48:55 | DESKTOP-4GE5HC3 | SYSTEM | rclone.exe started, with a command to copy data to https://temper/api/lab-sink/upload | Door 18, Explorer | Yes |
+| 13:49:10 | TM-AD01 | SYSTEM | naughty_or_nice.bat ran nltest to list the domain's trusts | Door 19 and Bonus 3, Explorer | Yes |
 | 13:49:47 | ns01-tmlab | j.nissen | GET request to 192.168.50.88 through the VPN, from 92.118.204.229 (session 10041) | Door 4, Third-Party Logs | Yes |
 
 ## Things to search for again
@@ -69,6 +71,7 @@
 | File | rclone.exe | Door 18 | No |
 | IP | 192.168.10.33 (DESKTOP-4GE5HC3) | Door 18 | No |
 | User | adm.nikolaj | Bonus 3 | No |
+| File | naughty_or_nice.bat | Door 19 | No |
 
 ## Answered
 - **What did the hidden command do?** Printed "ELFCREW-STAGE2", then waited half a second (Door 2)
