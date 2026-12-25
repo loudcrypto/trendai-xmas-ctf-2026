@@ -9,9 +9,9 @@
 
 It was easy to locate the file using Response Management.
 
-[Response Management task](../screenshots/c4-d21-query.png)
-[Collected file](../screenshots/c4-d21-file.png)
-[Text of the ransom note](../screenshots/c4-d21-answer.png)
+![Response Management task](../screenshots/c4-d21-query.png)
+![Collected file](../screenshots/c4-d21-file.png)
+![Text of the ransom note](../screenshots/c4-d21-answer.png)
 
 ### Key evidence
 
